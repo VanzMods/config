@@ -1,0 +1,5 @@
+{
+  "baseUrl": "http://203.175.125.253:2032",
+  "updatedAt": "2026-12-13T00:00:00.000Z",
+  "note": "Ganti baseUrl di sini kalau VPS pindah. APK ambil otomatis dari GitHub raw."
+}
